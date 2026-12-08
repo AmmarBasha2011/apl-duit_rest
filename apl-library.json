@@ -1,0 +1,20 @@
+{
+  "name": "duit_rest",
+  "package": "duit-rest",
+  "version": "1.0.0",
+  "title": "مكتبة duit_rest للغة APL",
+  "description": "مكتبة duit_rest للغة APL. كلمات عربية للغة APL تلف حزمة duit_rest.",
+  "entry": "duit_rest_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "duit-rest"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "duit_rest"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-duit_rest"
+}
